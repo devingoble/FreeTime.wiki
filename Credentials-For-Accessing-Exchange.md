@@ -1,0 +1,2 @@
+### Credentials
+ASP.NET Core recommendations are to specify secrets in environment variables. You can do this either in your docker container, or at the OS level. An alternative solution, if you are running IIS is to uncomment the provided environment variables in the web.config and fill them in with values for your environment. The credentials are composed of a user name, password and domain. Since this is an unsecured public-facing endpoint, it's advised that these credentials be for an account that only has read-only access to the appropriate Exchange calendar(s).
